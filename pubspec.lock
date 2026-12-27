@@ -236,10 +236,10 @@ packages:
     dependency: "direct main"
     description:
       name: flutter_stripe
-      sha256: "6064e5f8b3c16b7cbeb5ced10246ffd63b47e2a642e1c0734ab60e8f47098343"
+      sha256: "6d466e057405ecde60cf8ce4edd60e401135b42b8ff7269713b42b0a31dd6d8f"
       url: "https://pub.dev"
     source: hosted
-    version: "14.2.0"
+    version: "17.0.0"
   flutter_test:
     dependency: "direct dev"
     description: flutter
@@ -645,26 +645,26 @@ packages:
     dependency: transitive
     description:
       name: stripe_android
-      sha256: a027548e346821dd591eed596769eb49332155b5b3153340e14b4065ab68ba03
+      sha256: "22113802b26a15e72b39d9e17a86542ed6d60d0450cba0cd71c07b61a2869151"
       url: "https://pub.dev"
     source: hosted
-    version: "14.2.0"
+    version: "17.0.0"
   stripe_ios:
     dependency: transitive
     description:
       name: stripe_ios
-      sha256: f0d3964a1c60303bd456215944974a0aa6f9d985fbf394cbac451975f42e18db
+      sha256: eb94284db51956a39f39cced560c25008e89d4b9451eff7e3622ef15c7db6c17
       url: "https://pub.dev"
     source: hosted
-    version: "14.2.0"
+    version: "17.0.0"
   stripe_platform_interface:
     dependency: transitive
     description:
       name: stripe_platform_interface
-      sha256: e35f2a0954d4a8872a61a4f251992cb3e1a3d9bbeed676f598e6206cc9fad270
+      sha256: "086180707dc7157d16ebe1c41c432c81b355f266f6378d10268457aef75a8729"
       url: "https://pub.dev"
     source: hosted
-    version: "14.2.0"
+    version: "17.0.0"
   sync_http:
     dependency: transitive
     description:
