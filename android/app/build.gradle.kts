@@ -33,11 +33,27 @@ android {
         versionName = flutter.versionName
     }
 
+    // The release keystore, when one is provided.
+    val keystore = providers.environmentVariable("ANDROID_KEYSTORE_FILE").orNull
+    if (keystore != null) {
+        signingConfigs {
+            create("release") {
+                val password = providers.environmentVariable("ANDROID_KEYSTORE_PASSWORD").get()
+                storeFile = file(keystore)
+                storePassword = password
+                keyAlias = "release"
+                // A PKCS12 keystore uses one password for the store and the key.
+                keyPassword = password
+            }
+        }
+    }
+
     buildTypes {
         release {
-            // TODO: Add your own signing config for the release build.
-            // Signing with the debug keys for now, so `flutter run --release` works.
-            signingConfig = signingConfigs.getByName("debug")
+            // Debug keys without a keystore, so `flutter run --release` still works.
+            // The release workflow rejects an APK signed with them.
+            signingConfig = signingConfigs.findByName("release")
+                ?: signingConfigs.getByName("debug")
         }
     }
 }
