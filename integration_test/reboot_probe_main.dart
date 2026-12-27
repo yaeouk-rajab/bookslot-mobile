@@ -1,5 +1,5 @@
 import 'package:bookslot_mobile/app_services.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:timezone/data/latest_all.dart' as tz;
 
 /// App entry point for `.github/scripts/reboot-reminder-check.sh`: does a

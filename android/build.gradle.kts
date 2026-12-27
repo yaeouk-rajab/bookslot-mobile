@@ -22,3 +22,14 @@ subprojects {
 tasks.register<Delete>("clean") {
     delete(rootProject.layout.buildDirectory)
 }
+
+// Release lint on the Stripe plugin needs com.google.android.gms:play-services-tapandpay,
+// which is not on any public repository, so `flutter build apk --release` cannot resolve it.
+// Only that plugin's release lint is off; `flutter analyze` and the tests are unaffected.
+subprojects {
+    if (name == "stripe_android") {
+        tasks.configureEach {
+            if (name.startsWith("lintVital")) enabled = false
+        }
+    }
+}

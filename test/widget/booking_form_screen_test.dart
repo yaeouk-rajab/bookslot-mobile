@@ -7,7 +7,7 @@ import 'package:bookslot_mobile/models/slot.dart';
 import 'package:bookslot_mobile/screens/booking_form_screen.dart';
 import 'package:bookslot_mobile/services/local_bookings_store.dart';
 import 'package:bookslot_mobile/services/reminder_scheduler.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
